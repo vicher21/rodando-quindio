@@ -1,8 +1,8 @@
-
 "use client";
 
 import { useEffect, useState, type FormEvent } from "react";
 import ClientRegistration from "../components/client/ClientRegistration";
+import PushNotificationButton from "@/components/PushNotificationButton";
 import {
   getClientProfile,
   logoutClient,
@@ -518,6 +518,10 @@ export default function HomePage() {
                 <span className="section-kicker">TU PERFIL ESTÁ LISTO</span>
                 <h3>¡Hola, {profile.full_name.split(" ")[0]}!</h3>
                 <p>¿Qué necesitas hacer hoy?</p>
+              </div>
+
+              <div style={{ marginTop: "18px" }}>
+                <PushNotificationButton />
               </div>
 
               <span className="welcome-check">✓</span>
